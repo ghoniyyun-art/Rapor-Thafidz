@@ -1,0 +1,6 @@
+{
+  "name": "NGAJI - Sistem MI Al Firdaus",
+  "description": "Sistem informasi hafalan Al-Quran, setoran ngaji, rapor hafalan, jadwal guru, dan ekspor-impor Excel per kelas untuk MI Al Firdaus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
